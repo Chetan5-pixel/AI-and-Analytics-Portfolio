@@ -24,4 +24,4 @@ Career Interests
 
 Connect With Me
 - LinkedIn: [www.linkedin.com/in/chetan-kumar-0342a8454]
-- Email: ck3986224@gmail.com
+- Email: ck39862224@gmail.com
