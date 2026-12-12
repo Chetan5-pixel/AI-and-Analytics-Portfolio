@@ -24,10 +24,6 @@ The objective is to transform business data into meaningful visual insights that
 
 ![Tableau Dashboard](Tableau_Dashboard.png)
 
-## Project Files
-- `Superstore_Analysis.twbx` – Tableau Packaged Workbook
-- `Tableau_Dashboard.png` – Dashboard Screenshot
-
 ## Project Objectives
 - Analyze sales and profitability patterns.
 - Identify business performance trends.
