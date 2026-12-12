@@ -20,10 +20,6 @@ The objective is to transform business data into meaningful visual insights that
 - Sales Analysis by Shipping Mode and Category
 - Profit Margin Analysis
 
-## Dashboard Preview
-
-![Tableau Dashboard](Tableau_Dashboard.png)
-
 ## Project Objectives
 - Analyze sales and profitability patterns.
 - Identify business performance trends.
